@@ -15,14 +15,14 @@ importers:
         specifier: ^5.9.1
         version: 5.9.1(@standard-schema/spec@1.1.0)(effect@3.18.4)(react-hook-form@7.92.0(@types/react@19.3.0)(react@19.3.1))(zod@4.6.7)
       '@langchain/core':
-        specifier: ^1.4.2
-        version: 1.4.2(@opentelemetry/api@1.9.0)(openai@7.56.0(google-auth-library@10.9.1(supports-color@7.2.0))(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)
+        specifier: ^1.5.1
+        version: 1.5.1(@opentelemetry/api@1.9.0)(openai@7.56.0(google-auth-library@10.9.1(supports-color@7.2.0))(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)
       '@langchain/google-genai':
-        specifier: ^2.3.6
-        version: 2.3.6(@langchain/core@1.4.2(@opentelemetry/api@1.9.0)(openai@7.56.0(google-auth-library@10.9.1(supports-color@7.2.0))(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))
+        specifier: ^2.3.7
+        version: 2.3.7(@langchain/core@1.5.1(@opentelemetry/api@1.9.0)(openai@7.56.0(google-auth-library@10.9.1(supports-color@7.2.0))(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))
       '@langchain/openai':
-        specifier: ^1.8.4
-        version: 1.8.4(@langchain/core@1.4.2(@opentelemetry/api@1.9.0)(openai@7.56.0(google-auth-library@10.9.1(supports-color@7.2.0))(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))(google-auth-library@10.9.1(supports-color@7.2.0))(ws@8.21.3)
+        specifier: ^1.8.5
+        version: 1.8.5(@langchain/core@1.5.1(@opentelemetry/api@1.9.0)(openai@7.56.0(google-auth-library@10.9.1(supports-color@7.2.0))(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))(google-auth-library@10.9.1(supports-color@7.2.0))(ws@8.21.3)
       '@lottiefiles/dotlottie-react':
         specifier: ^0.22.3
         version: 0.22.3(react@19.3.1)
@@ -78,11 +78,11 @@ importers:
         specifier: ^15.5.13
         version: 15.5.13
       '@upstash/ratelimit':
-        specifier: ^2.2.1
-        version: 2.2.1(@upstash/redis@1.41.0)
+        specifier: ^2.2.3
+        version: 2.2.3(@upstash/redis@1.41.1)
       '@upstash/redis':
-        specifier: ^1.41.0
-        version: 1.41.0
+        specifier: ^1.41.1
+        version: 1.41.1
       axios:
         specifier: ^1.21.1
         version: 1.21.1(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
@@ -229,8 +229,8 @@ importers:
         specifier: ^9.1.7
         version: 9.1.7
       lint-staged:
-        specifier: ^17.6.1
-        version: 17.6.1
+        specifier: ^17.6.2
+        version: 17.6.2
       prettier:
         specifier: ^3.8.1
         version: 3.8.1
@@ -828,21 +828,21 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@langchain/core@1.4.2':
-    resolution: {integrity: sha512-XjYUhRmgtKvopQtSQEYR9WQZMOUtN7yXsYapu7Zvo9leRN18CPPoa4Nj2+lYL0rC+zIG0HOFkY/2Cn813CBdNA==}
+  '@langchain/core@1.5.1':
+    resolution: {integrity: sha512-vPtTZGYxzpJBDJ4BHkPJZpC4+ceAFl+Fs1YCXy2VQiUsPRvNEJmXIE/sJLza5MroKRltPLMfJ/qIsSPHqUBr1w==}
     engines: {node: '>=20'}
 
-  '@langchain/google-genai@2.3.6':
-    resolution: {integrity: sha512-swtEcRAREBgxGUIWG8D49ePA0qEtUwkXpjdTRwPiMPBlyJ1LNkiWjh3Rs0QsyTAkJC3UJNl86Wsgs4gVmwhD5w==}
+  '@langchain/google-genai@2.3.7':
+    resolution: {integrity: sha512-vl5tn7lLbN7LzGBopRH1VsC7dJv/ZAiO5oMRbzHNqIXyU6cEGW+RBtrRxYdb0JW6AoRAmjL94+2gKuCyDJtKng==}
     engines: {node: '>=20'}
     peerDependencies:
-      '@langchain/core': ^1.3.5
+      '@langchain/core': ^1.5.0
 
-  '@langchain/openai@1.8.4':
-    resolution: {integrity: sha512-SMbIgGuZrjntuzOr1K6SR+6www3niEGvQ2mLDWHuEHNjYqxGBwelmfb/Mqd9GeFhb5BXFhnpbvHDpy6O2jtQKg==}
+  '@langchain/openai@1.8.5':
+    resolution: {integrity: sha512-BOwfSNIquC+8E5hJqoYiO7PTuXDo271bMNHeKk+KYFG9+mY5cJ9O5gfnvhEy0Y+AlE6gi5XfVtVrWbvRcZs2iA==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@langchain/core': ^1.4.0
+      '@langchain/core': ^1.5.0
 
   '@lottiefiles/dotlottie-react@0.22.3':
     resolution: {integrity: sha512-TBcQsb7FqprGEKsn8D1w+HGINz9t8LAz1wgcYVej4I964SbwzDPxnuCoGV/c8WIdIxn/XAmDRzSXQljSRpOtsA==}
@@ -2050,13 +2050,13 @@ packages:
     resolution: {integrity: sha512-7qJHGxpQgQr9/vmeS1PktEwvNAF7TI4iJDi8Pu2CFZ9YUGHZH4fOP5TfYlZ4aVxfopnELiE4BS4FBjyK7V1/xQ==}
     engines: {node: '>=16.0.0'}
 
-  '@upstash/ratelimit@2.2.1':
-    resolution: {integrity: sha512-SE2BU4h4+Ua/5SLKkrXZ8j1hYZt8xge3dGD3mnMeDls1CiOpau8Q8gipdVtbbzjIxBxRutJqCBoeXqSa1HH3lg==}
+  '@upstash/ratelimit@2.2.3':
+    resolution: {integrity: sha512-cf4c8LBtJenbizSWYvWN+9vh7z+ywnZaaRH+J+p3w7i06ZUAXAeKzGQc19hgrSlQM8REtvS/CHMnsT+8lXV4VQ==}
     peerDependencies:
-      '@upstash/redis': ^1.38.2
+      '@upstash/redis': ^1.41.1
 
-  '@upstash/redis@1.41.0':
-    resolution: {integrity: sha512-TIu9C1B0ToXQLXt2M1LQuGZ6nkMjOZPIdJyU0GGWKZToa/MvJF8x2IRDOPMIAw2BLGXGhi1aZr5AnhlXu4YLXg==}
+  '@upstash/redis@1.41.1':
+    resolution: {integrity: sha512-HT5ixMRbylOM058GETYbh1DKV0Q5qL5bRf7YpOzpp3VR2YZNoYqsWznPvFWNFQEBTPcGANWoCDvA1+M2f6ub4w==}
 
   acorn-jsx@5.3.2:
     resolution: {integrity: sha512-rq9s+JNhf0IChjtDXxllJ7g41oZk5SlXtp0LHwyA5cejwn7vKmKp4pPri6YEePv2PU65sAsegbXtIinmDFDXgQ==}
@@ -3521,8 +3521,8 @@ packages:
     resolution: {integrity: sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA==}
     engines: {node: '>= 12.0.0'}
 
-  lint-staged@17.6.1:
-    resolution: {integrity: sha512-3MXgVN7BERDR/6CXZs2fDHGc+r0+hlvGAa9wqMlVbIS6RVRuaPOnb5SnN6wMXulwfEy9DXVkMVUN/8cUlpPDnw==}
+  lint-staged@17.6.2:
+    resolution: {integrity: sha512-c/JaXaXmleubmKUwwp4OAcq55RV9Z3HTUNdqdqPh2srtmP9Of3bcR6o00GoWDUye+9JhMuoYkhYqAVPIOZKcsw==}
     engines: {node: '>=22.22.1'}
     hasBin: true
 
@@ -5439,7 +5439,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@langchain/core@1.4.2(@opentelemetry/api@1.9.0)(openai@7.56.0(google-auth-library@10.9.1(supports-color@7.2.0))(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)':
+  '@langchain/core@1.5.1(@opentelemetry/api@1.9.0)(openai@7.56.0(google-auth-library@10.9.1(supports-color@7.2.0))(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)':
     dependencies:
       '@cfworker/json-schema': 4.1.6
       '@standard-schema/spec': 1.1.0
@@ -5455,14 +5455,14 @@ snapshots:
       - openai
       - ws
 
-  '@langchain/google-genai@2.3.6(@langchain/core@1.4.2(@opentelemetry/api@1.9.0)(openai@7.56.0(google-auth-library@10.9.1(supports-color@7.2.0))(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))':
+  '@langchain/google-genai@2.3.7(@langchain/core@1.5.1(@opentelemetry/api@1.9.0)(openai@7.56.0(google-auth-library@10.9.1(supports-color@7.2.0))(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))':
     dependencies:
       '@google/generative-ai': 0.24.1
-      '@langchain/core': 1.4.2(@opentelemetry/api@1.9.0)(openai@7.56.0(google-auth-library@10.9.1(supports-color@7.2.0))(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)
+      '@langchain/core': 1.5.1(@opentelemetry/api@1.9.0)(openai@7.56.0(google-auth-library@10.9.1(supports-color@7.2.0))(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)
 
-  '@langchain/openai@1.8.4(@langchain/core@1.4.2(@opentelemetry/api@1.9.0)(openai@7.56.0(google-auth-library@10.9.1(supports-color@7.2.0))(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))(google-auth-library@10.9.1(supports-color@7.2.0))(ws@8.21.3)':
+  '@langchain/openai@1.8.5(@langchain/core@1.5.1(@opentelemetry/api@1.9.0)(openai@7.56.0(google-auth-library@10.9.1(supports-color@7.2.0))(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))(google-auth-library@10.9.1(supports-color@7.2.0))(ws@8.21.3)':
     dependencies:
-      '@langchain/core': 1.4.2(@opentelemetry/api@1.9.0)(openai@7.56.0(google-auth-library@10.9.1(supports-color@7.2.0))(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)
+      '@langchain/core': 1.5.1(@opentelemetry/api@1.9.0)(openai@7.56.0(google-auth-library@10.9.1(supports-color@7.2.0))(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)
       js-tiktoken: 1.0.21
       openai: 7.56.0(google-auth-library@10.9.1(supports-color@7.2.0))(ws@8.21.3)(zod@4.6.7)
       zod: 4.6.7
@@ -6754,14 +6754,14 @@ snapshots:
 
   '@upstash/core-analytics@0.0.10':
     dependencies:
-      '@upstash/redis': 1.41.0
+      '@upstash/redis': 1.41.1
 
-  '@upstash/ratelimit@2.2.1(@upstash/redis@1.41.0)':
+  '@upstash/ratelimit@2.2.3(@upstash/redis@1.41.1)':
     dependencies:
       '@upstash/core-analytics': 0.0.10
-      '@upstash/redis': 1.41.0
+      '@upstash/redis': 1.41.1
 
-  '@upstash/redis@1.41.0':
+  '@upstash/redis@1.41.1':
     dependencies:
       uncrypto: 0.1.3
 
@@ -8450,7 +8450,7 @@ snapshots:
       lightningcss-win32-arm64-msvc: 1.33.0
       lightningcss-win32-x64-msvc: 1.33.0
 
-  lint-staged@17.6.1:
+  lint-staged@17.6.2:
     dependencies:
       picomatch: 4.0.7
       string-argv: 0.4.0
