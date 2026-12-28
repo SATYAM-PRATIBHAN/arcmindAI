@@ -99,7 +99,7 @@
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
     "prettier": "^3.8.1",
-    "prisma": "^6.19.0",
+    "prisma": "^8.0.1",
     "tailwindcss": "^4",
     "tw-animate-css": "^1.5.0",
     "typescript": "^5"
